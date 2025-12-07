@@ -1,4 +1,3 @@
 {
-    "github.copilot.enabled": false,
-    "vsintellicode.enabled": false
+  "github.copilot.enable": { "*": false },
 }
